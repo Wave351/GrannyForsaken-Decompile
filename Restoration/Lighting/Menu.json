@@ -1,0 +1,561 @@
+{
+ "scene": "Menu",
+ "lightmapsMode": 1,
+ "lightmapCount": 16,
+ "directional": true,
+ "renderers": [
+  {
+   "path": "Map#-1/GrannysHouse#0/PowerBox#2/PowerBox#2",
+   "index": 1,
+   "st": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "staticBatched": true
+  },
+  {
+   "path": "Map#-1/GrannysHouse#0/HouseGarageUpdate#20/Cube (2)#11",
+   "index": 1,
+   "st": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "staticBatched": true
+  },
+  {
+   "path": "Map#-1/GrannysHouse#0/BackyardUpdate#18/WallExtra (1)#2",
+   "index": 1,
+   "st": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "staticBatched": true
+  },
+  {
+   "path": "Map#-1/GrannysHouse#0/BackyardUpdate#18/BackyardGras#3",
+   "index": 11,
+   "st": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "staticBatched": true
+  },
+  {
+   "path": "Map#-1/GrannysHouse#0/HouseAtticUpdate#19/AtticRoof#2",
+   "index": 3,
+   "st": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "staticBatched": true
+  },
+  {
+   "path": "Map#-1/GrannysHouse#0/Walls#1",
+   "index": 9,
+   "st": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "staticBatched": true
+  },
+  {
+   "path": "Map#-1/GrannysHouse#0/HouseAtticUpdate#19/AtticWalls#3",
+   "index": 9,
+   "st": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "staticBatched": true
+  },
+  {
+   "path": "Map#-1/GrannysHouse#0/HouseGarageUpdate#20/BackyardWall (3)#5",
+   "index": 12,
+   "st": [
+    0.6581249833106995,
+    0.6587022542953491,
+    -0.010721093975007534,
+    0.6279392242431641
+   ]
+  },
+  {
+   "path": "Map#-1/GrannysHouse#0/BackyardUpdate#18/WallExtra#1",
+   "index": 4,
+   "st": [
+    0.11679687350988388,
+    0.11749767512083054,
+    0.16319140791893005,
+    0.8702086210250854
+   ]
+  },
+  {
+   "path": "Map#-1/GrannysHouse#0/HouseUpdate1#14/Block Stupid Area That Doesnt Work Or Do Shit So Fuck this area fuck it#10",
+   "index": 9,
+   "st": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "staticBatched": true
+  },
+  {
+   "path": "Map#-1/GrannysHouse#0/HouseGarageUpdate#20/BackyardWall (5)#7",
+   "index": 5,
+   "st": [
+    0.44543716311454773,
+    0.44465652108192444,
+    0.498415470123291,
+    0.47401702404022217
+   ]
+  },
+  {
+   "path": "Map#-1/GrannysHouse#0/Furniture#5/KitchenFurniture#0/KitchenFurniture#0",
+   "index": 6,
+   "st": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "staticBatched": true
+  },
+  {
+   "path": "Map#-1/GrannysHouse#0/HouseAtticUpdate#19/Cube#0",
+   "index": 0,
+   "st": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "staticBatched": true
+  },
+  {
+   "path": "Map#-1/GrannysHouse#0/ChestSpawns#8/Chest#0/Kista#0",
+   "index": 9,
+   "st": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "staticBatched": true
+  },
+  {
+   "path": "Map#-1/GrannysHouse#0/BackyardUpdate#18/BackyardWall (2)#9",
+   "index": 10,
+   "st": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "staticBatched": true
+  },
+  {
+   "path": "Map#-1/GrannysHouse#0/BackyardUpdate#18/DoorFrame#0",
+   "index": 0,
+   "st": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "staticBatched": true
+  },
+  {
+   "path": "Map#-1/GrannysHouse#0/BackyardUpdate#18/BarberWire (2)#7",
+   "index": 6,
+   "st": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "staticBatched": true
+  },
+  {
+   "path": "Map#-1/GrannysHouse#0/HouseUpdate1#14/HouseUpdateFurniture#4",
+   "index": 1,
+   "st": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "staticBatched": true
+  },
+  {
+   "path": "Map#-1/GrannysHouse#0/Furniture#5/BasementFurniture#5/BasementFurniture#0",
+   "index": 13,
+   "st": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "staticBatched": true
+  },
+  {
+   "path": "Map#-1/GrannysHouse#0/BackyardUpdate#18/BarberWire (1)#8",
+   "index": 7,
+   "st": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "staticBatched": true
+  },
+  {
+   "path": "Map#-1/GrannysHouse#0/Furniture#5/LivingRoomFurniture#1/Furniture#2",
+   "index": 5,
+   "st": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "staticBatched": true
+  },
+  {
+   "path": "Map#-1/GrannysHouse#0/HouseGarageUpdate#20/WallExtra (2)#1",
+   "index": 5,
+   "st": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "staticBatched": true
+  },
+  {
+   "path": "Map#-1/GrannysHouse#0/HouseUpdate1#14/HouseUpdate1Walls#1",
+   "index": 0,
+   "st": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "staticBatched": true
+  },
+  {
+   "path": "Map#-1/GrannysHouse#0/Furniture#5/HallFurniture#2/HallFurniture#4",
+   "index": 13,
+   "st": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "staticBatched": true
+  },
+  {
+   "path": "Map#-1/GrannysHouse#0/HouseAtticUpdate#19/TeddyShit#5",
+   "index": 13,
+   "st": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "staticBatched": true
+  },
+  {
+   "path": "Map#-1/GrannysHouse#0/HouseAtticUpdate#19/Wheelchair#9",
+   "index": 9,
+   "st": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "staticBatched": true
+  },
+  {
+   "path": "Map#-1/GrannysHouse#0/HouseGarageUpdate#20/DoorFrame (1)#0",
+   "index": 0,
+   "st": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "staticBatched": true
+  },
+  {
+   "path": "Map#-1/GrannysHouse#0/HouseGarageUpdate#20/HouseUpdateFurniture#8",
+   "index": 14,
+   "st": [
+    0.14453181624412537,
+    0.14451652765274048,
+    0.7337849736213684,
+    0.6118032336235046
+   ]
+  },
+  {
+   "path": "Map#-1/GrannysHouse#0/HouseAtticUpdate#19/AtticUpdateFurniture#6",
+   "index": 13,
+   "st": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "staticBatched": true
+  },
+  {
+   "path": "Map#-1/GrannysHouse#0/Furniture#5/KitchenFurniture#0/Microwave#8/Micro#0",
+   "index": 4,
+   "st": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "staticBatched": true
+  },
+  {
+   "path": "Map#-1/GrannysHouse#0/ExitDoor#3/ExitDoorLocks#0/PadlockCode#4/PadlockCodeHolder#2",
+   "index": 0,
+   "st": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "staticBatched": true
+  },
+  {
+   "path": "Map#-1/GrannysHouse#0/BackyardUpdate#18/BackyardPlayhouse#11/Lekhus#0",
+   "index": 14,
+   "st": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "staticBatched": true
+  },
+  {
+   "path": "Map#-1/GrannysHouse#0/Floor#0",
+   "index": 1,
+   "st": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "staticBatched": true
+  },
+  {
+   "path": "Map#-1/GrannysHouse#0/BackyardUpdate#18/GiljotinParent2#12/Giljotin01#0",
+   "index": 12,
+   "st": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "staticBatched": true
+  },
+  {
+   "path": "Map#-1/GrannysHouse#0/HouseUpdate1#14/HouseUpdate1Floor#0",
+   "index": 4,
+   "st": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "staticBatched": true
+  },
+  {
+   "path": "Map#-1/GrannysHouse#0/ExtraHidingSpots#15",
+   "index": 7,
+   "st": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "staticBatched": true
+  },
+  {
+   "path": "Map#-1/GrannysHouse#0/HouseAtticUpdate#19/Stairs#4",
+   "index": 14,
+   "st": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "staticBatched": true
+  },
+  {
+   "path": "Map#-1/GrannysHouse#0/BackyardUpdate#18/BackyardWall (1)#5",
+   "index": 11,
+   "st": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "staticBatched": true
+  },
+  {
+   "path": "Map#-1/GrannysHouse#0/HouseUpdate1#14/ScrewdriverPlate#5",
+   "index": 4,
+   "st": [
+    0.26300784945487976,
+    0.26693329215049744,
+    0.28532224893569946,
+    0.7908497452735901
+   ]
+  },
+  {
+   "path": "Map#-1/GrannysHouse#0/HouseAtticUpdate#19/AtticFloor#1",
+   "index": 2,
+   "st": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "staticBatched": true
+  },
+  {
+   "path": "Map#-1/GrannysHouse#0/HouseGarageUpdate#20/BackyardGras (2)#4",
+   "index": 10,
+   "st": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "staticBatched": true
+  },
+  {
+   "path": "Map#-1/GrannysHouse#0/BackyardUpdate#18/BackyardWall#4",
+   "index": 14,
+   "st": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "staticBatched": true
+  },
+  {
+   "path": "Map#-1/GrannysHouse#0/HouseGarageUpdate#20/BackyardWall (4)#6",
+   "index": 15,
+   "st": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "staticBatched": true
+  },
+  {
+   "path": "Map#-1/GrannysHouse#0/HouseAtticUpdate#19/PrisonCellShit#7",
+   "index": 8,
+   "st": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "staticBatched": true
+  },
+  {
+   "path": "Map#-1/GrannysHouse#0/HouseGarageUpdate#20/Cube#10",
+   "index": 11,
+   "st": [
+    0.0514695905148983,
+    0.051357660442590714,
+    0.9425269365310669,
+    0.8569976091384888
+   ]
+  },
+  {
+   "path": "Map#-1/GrannysHouse#0/Furniture#5/Bedroom1Furniture#3/FurnitureBedroom1#0",
+   "index": 7,
+   "st": [
+    0.8309735655784607,
+    0.8305419683456421,
+    -0.002757709240540862,
+    -0.0027560233138501644
+   ]
+  },
+  {
+   "path": "Map#-1/GrannysHouse#0/HouseGarageUpdate#20/WallExtra (3)#2",
+   "index": 0,
+   "st": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "staticBatched": true
+  },
+  {
+   "path": "Map#-1/GrannysHouse#0/Furniture#5/Bedroom2Furniture#4/FurnitureBedroom2#0",
+   "index": 8,
+   "st": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "staticBatched": true
+  },
+  {
+   "path": "Map#-1/GrannysHouse#0/HouseGarageUpdate#20/BackyardGras (1)#3",
+   "index": 12,
+   "st": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "staticBatched": true
+  },
+  {
+   "path": "Map#-1/GrannysHouse#0/HouseUpdate1#14/HouseUpdate1Stairs#2",
+   "index": 1,
+   "st": [
+    1,
+    1,
+    0,
+    0
+   ],
+   "staticBatched": true
+  },
+  {
+   "path": "Map#-1/GrannysHouse#0/BackyardUpdate#18/BarberWire#6",
+   "index": 4,
+   "st": [
+    0.14789822697639465,
+    0.14837059378623962,
+    0.6338281035423279,
+    0.8440675139427185
+   ]
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+public enum ItemType
+{
+	None = 0,
+	Vase = 1,
+	PadlockKey = 2,
+	MasterKey = 3,
+	Hammer = 4,
+	CuttingPliers = 5,
+	SafeKey = 6,
+	PadlockCode = 7,
+	Battery = 8,
+	Screwdriver = 9,
+	ChestKey = 10,
+	PaintingPicture1 = 11,
+	PaintingPicture2 = 12,
+	PaintingPicture3 = 13,
+	PaintingPicture4 = 14,
+	PaintingPicture5 = 15,
+	BoxCode = 16,
+	Cog = 17,
+	PlayhouseKey = 18,
+	Melon = 19,
+	CarKey = 20,
+	Teddy = 21,
+	Book = 22,
+	Meat = 23,
+	SpecialKey = 24
+}
