@@ -57,6 +57,7 @@ The game runs from the warning screen through the menu into the house, and Grann
 
 ## Related decompiles
 
+- [Granny: Chapter Two](https://github.com/Wave351/GrannyChapterTwo-Decompile)
 - [Granny: Recaptured](https://github.com/Wave351/GrannyRecaptured-Decompile)
 - [Granny 2 Enhanced](https://github.com/Wave351/Granny2Enhanced-Decompile)
 - [Granny 3 Evolved](https://github.com/Wave351/Granny3Evolved-Decompile)
